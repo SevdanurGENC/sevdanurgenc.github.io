@@ -45,6 +45,21 @@
             .lang-switch button { border: 0; background: transparent; padding: 0.3rem 0.8rem; font-weight: 800; font-size: 0.85rem; color: #CC0000; cursor: pointer; }
             .lang-switch button[aria-pressed="true"] { background: #CC0000; color: #fff; }
             .subheading a { overflow-wrap: anywhere; }
+            .app-card { border: 1px solid #e9ecef; border-radius: 0.75rem; padding: 1.5rem; margin-bottom: 2.5rem; box-shadow: 0 2px 10px rgba(0,0,0,.04); }
+            .app-card h3 { margin-bottom: 0.25rem; }
+            .app-card h3 a { color: inherit; }
+            .app-tagline { color: #CC0000; font-weight: 800; margin-bottom: 0.9rem; }
+            .app-badges { margin: 0.75rem 0 1.1rem; }
+            .app-badges span { display: inline-block; background: #f1f3f5; color: #495057; border-radius: 1rem; padding: 0.2rem 0.7rem; margin: 0 0.35rem 0.4rem 0; font-size: 0.8rem; font-weight: 700; }
+            .app-btn { display: inline-block; background: #CC0000; color: #fff !important; border-radius: 2rem; padding: 0.45rem 1.2rem; font-weight: 800; text-decoration: none !important; }
+            .app-btn:hover { background: #a30000; }
+            .app-gallery .app-main { display: block; border-radius: 0.5rem; overflow: hidden; border: 1px solid #dee2e6; }
+            .app-gallery .app-main img { display: block; width: 100%; height: auto; }
+            .app-thumbs { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
+            .app-thumbs button { flex: 1 1 0; padding: 0; border: 2px solid transparent; border-radius: 0.35rem; overflow: hidden; background: none; cursor: pointer; opacity: 0.6; transition: opacity .15s; }
+            .app-thumbs button:hover, .app-thumbs button.active { opacity: 1; border-color: #CC0000; }
+            .app-thumbs img { display: block; width: 100%; height: auto; }
+            @media (max-width: 575.98px) { .app-card { padding: 1rem; } }
             @media (max-width: 575.98px) { #about h1 { font-size: 3rem; line-height: 1.1; } .resume-section h2 { font-size: 2.2rem; overflow-wrap: anywhere; } }
             @media (max-width: 991.98px) { .lang-switch { top: 0.6rem; right: 4.5rem; } }
         </style>
@@ -70,6 +85,7 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#publications"><span class="l-tr">Yayınlar</span><span class="l-en" lang="en">Publications</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#books"><span class="l-tr">Kitaplar</span><span class="l-en" lang="en">Books</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects"><span class="l-tr">Projeler</span><span class="l-en" lang="en">Projects</span></a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#apps"><span class="l-tr">Uygulamalar</span><span class="l-en" lang="en">Apps</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#talks"><span class="l-tr">Söyleşiler</span><span class="l-en" lang="en">Talks</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#theses"><span class="l-tr">Tezler</span><span class="l-en" lang="en">Theses</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#courses"><span class="l-tr">Dersler</span><span class="l-en" lang="en">Courses</span></a></li>
@@ -339,6 +355,78 @@
             </section>
             <hr class="m-0" />
 
+            <!-- Apps-->
+            <section class="resume-section" id="apps">
+                <div class="resume-section-content">
+                    <h2 class="mb-3"><span class="l-tr">Uygulamalar</span><span class="l-en" lang="en">Apps</span></h2>
+                    <p class="lead mb-5"><span class="l-tr">Kuantum hesaplamayı her yaştan öğrenene tarayıcıda, uygulayarak öğretmek için geliştirdiğim eğitim uygulamaları.</span><span class="l-en" lang="en">Educational apps I have developed to teach quantum computing hands-on, in the browser, to learners of every age.</span></p>
+                    <div class="app-card" id="app-studioquantum">
+                        <div class="row">
+                            <div class="col-lg-7 mb-4 mb-lg-0">
+                                <div class="app-gallery">
+                                    <a class="app-main" href="assets/img/apps/studioquantum-1.jpg" target="_blank" rel="noopener"><img src="assets/img/apps/studioquantum-1.jpg" alt="Studio Quantum: Ana sayfa" loading="lazy" /></a>
+                                    <div class="app-thumbs">
+                                    <button type="button" class="active" data-full="assets/img/apps/studioquantum-1.jpg" aria-label="Ana sayfa"><img src="assets/img/apps/studioquantum-1.jpg" alt="Studio Quantum: Ana sayfa" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/studioquantum-2.jpg" aria-label="Simülatörler"><img src="assets/img/apps/studioquantum-2.jpg" alt="Studio Quantum: Simülatörler" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/studioquantum-3.jpg" aria-label="BB84 kuantum anahtar dağıtımı simülatörü"><img src="assets/img/apps/studioquantum-3.jpg" alt="Studio Quantum: BB84 kuantum anahtar dağıtımı simülatörü" loading="lazy" /></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 lang="en"><a href="https://studioquantum.org/" target="_blank" rel="noopener">Studio Quantum</a></h3>
+                                <div class="app-tagline"><span class="l-tr">Bitten kübite, deneyerek öğren.</span><span class="l-en" lang="en">From bits to qubits, learn by doing.</span></div>
+                                <p><span class="l-tr">Kuantum hesaplamayı Doppler etkisinden Qiskit’e uzanan 26 projeyle öğreten bir eğitim platformu. Her projede tarayıcıda çalışan bir simülatör, adım adım görevler ve soru sorulabilen bir asistan var. Başlangıç, orta ve uzman seviyeleriyle hem yeni başlayanlara hem de uzmanlara hitap ediyor.</span><span class="l-en" lang="en">An educational platform that teaches quantum computing through 26 projects, from the Doppler effect to Qiskit. Each project comes with a simulator that runs in the browser, step-by-step tasks and an assistant to ask questions. With beginner, intermediate and expert levels, it serves newcomers and experts alike.</span></p>
+                                <div class="app-badges"><span><span class="l-tr">26 proje</span><span class="l-en" lang="en">26 projects</span></span><span><span class="l-tr">23 tarayıcı simülatörü</span><span class="l-en" lang="en">23 browser simulators</span></span><span><span class="l-tr">3 seviye</span><span class="l-en" lang="en">3 levels</span></span><span><span class="l-tr">Python ve Arduino laboratuvarları</span><span class="l-en" lang="en">Python and Arduino labs</span></span><span><span class="l-tr">Türkçe / İngilizce</span><span class="l-en" lang="en">Turkish / English</span></span></div>
+                                <a class="app-btn" href="https://studioquantum.org/" target="_blank" rel="noopener"><span class="l-tr">Uygulamayı aç</span><span class="l-en" lang="en">Open the app</span> <i class="fas fa-external-link-alt ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-card" id="app-quantumly">
+                        <div class="row">
+                            <div class="col-lg-7 mb-4 mb-lg-0">
+                                <div class="app-gallery">
+                                    <a class="app-main" href="assets/img/apps/quantumly-1.jpg" target="_blank" rel="noopener"><img src="assets/img/apps/quantumly-1.jpg" alt="Quantumly: Tek kübit demosu: H kapısı" loading="lazy" /></a>
+                                    <div class="app-thumbs">
+                                    <button type="button" class="active" data-full="assets/img/apps/quantumly-1.jpg" aria-label="Tek kübit demosu: H kapısı"><img src="assets/img/apps/quantumly-1.jpg" alt="Quantumly: Tek kübit demosu: H kapısı" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/quantumly-2.jpg" aria-label="Devre ve otomatik oluşan kod"><img src="assets/img/apps/quantumly-2.jpg" alt="Quantumly: Devre ve otomatik oluşan kod" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/quantumly-3.jpg" aria-label="Sürükle-bırak devre tasarımı"><img src="assets/img/apps/quantumly-3.jpg" alt="Quantumly: Sürükle-bırak devre tasarımı" loading="lazy" /></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 lang="en"><a href="https://quantumly-app.web.app/" target="_blank" rel="noopener">Quantumly</a></h3>
+                                <div class="app-tagline"><span class="l-tr">Kuantum programlarını öğren, kur ve çalıştır.</span><span class="l-en" lang="en">Learn, build and run quantum programs.</span></div>
+                                <p><span class="l-tr">İlk kübitten gerçek algoritmalara uzanan adım adım derslerle kuantum programlamayı öğreten bir web uygulaması. Kapılar sürüklenerek devre kuruluyor; OpenQASM ve Python kodu kendiliğinden oluşuyor ve devre kapı kapı izlenebiliyor. Kaydedilebilir raporlar ve yapay zekâ yardımcısı da sunuyor. Google hesabıyla giriş yapılıyor, erişim yönetici onayıyla açılıyor.</span><span class="l-en" lang="en">A web app that teaches quantum programming through step-by-step lessons, from the first qubit to real algorithms. Circuits are built by dragging gates, OpenQASM and Python code is generated automatically, and each gate can be followed step by step. It also offers savable reports and an AI helper. Sign-in is with a Google account and access is granted on approval.</span></p>
+                                <div class="app-badges"><span><span class="l-tr">99 ders</span><span class="l-en" lang="en">99 lessons</span></span><span><span class="l-tr">120 canlı devre</span><span class="l-en" lang="en">120 live circuits</span></span><span><span class="l-tr">168 Python programı</span><span class="l-en" lang="en">168 Python programs</span></span><span><span class="l-tr">221 test sorusu</span><span class="l-en" lang="en">221 quiz questions</span></span><span><span class="l-tr">Telefonda da çalışır</span><span class="l-en" lang="en">Works on phones</span></span></div>
+                                <a class="app-btn" href="https://quantumly-app.web.app/" target="_blank" rel="noopener"><span class="l-tr">Uygulamayı aç</span><span class="l-en" lang="en">Open the app</span> <i class="fas fa-external-link-alt ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-card" id="app-qmanlab">
+                        <div class="row">
+                            <div class="col-lg-7 mb-4 mb-lg-0">
+                                <div class="app-gallery">
+                                    <a class="app-main" href="assets/img/apps/qmanlab-1.jpg" target="_blank" rel="noopener"><img src="assets/img/apps/qmanlab-1.jpg" alt="Q-Man Lab: Ana sayfa ve Q-Man" loading="lazy" /></a>
+                                    <div class="app-thumbs">
+                                    <button type="button" class="active" data-full="assets/img/apps/qmanlab-1.jpg" aria-label="Ana sayfa ve Q-Man"><img src="assets/img/apps/qmanlab-1.jpg" alt="Q-Man Lab: Ana sayfa ve Q-Man" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/qmanlab-2.jpg" aria-label="Tuğlalarla dolanıklık devresi"><img src="assets/img/apps/qmanlab-2.jpg" alt="Q-Man Lab: Tuğlalarla dolanıklık devresi" loading="lazy" /></button>
+                                    <button type="button" data-full="assets/img/apps/qmanlab-3.jpg" aria-label="Kuantopolis hikâyesi"><img src="assets/img/apps/qmanlab-3.jpg" alt="Q-Man Lab: Kuantopolis hikâyesi" loading="lazy" /></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 lang="en"><a href="https://qman-lab.web.app/" target="_blank" rel="noopener">Q-Man Lab</a></h3>
+                                <div class="app-tagline"><span class="l-tr">Kuantum dünyasını tuğla tuğla kur!</span><span class="l-en" lang="en">Build the quantum world brick by brick!</span></div>
+                                <p><span class="l-tr">Çocuklar, sınıflar ve aileler için tasarlanmış eğlenceli bir kuantum laboratuvarı. Süper gücü süperpozisyon olan kahraman Q-Man eşliğinde, masadaki tuğlalarla kuantum devreleri kuruluyor, ekranda canlandırılıyor ve sonuçları görülüyor. Animasyonlar ve dokuz bölümlük Kuantopolis hikâyesi, kavramları oyunla anlatıyor.</span><span class="l-en" lang="en">A playful quantum lab designed for children, classrooms and families. Together with Q-Man, a hero whose superpower is superposition, learners build quantum circuits from bricks, animate them on screen and see the results. Animations and the nine-chapter Quantopolis story explain the concepts through play.</span></p>
+                                <div class="app-badges"><span><span class="l-tr">6–99 yaş</span><span class="l-en" lang="en">Ages 6–99</span></span><span><span class="l-tr">Sınıf ve aile için</span><span class="l-en" lang="en">For classrooms and families</span></span><span><span class="l-tr">Devre animasyonları</span><span class="l-en" lang="en">Circuit animations</span></span><span><span class="l-tr">9 bölümlük hikâye</span><span class="l-en" lang="en">9-chapter story</span></span><span><span class="l-tr">Türkçe / İngilizce</span><span class="l-en" lang="en">Turkish / English</span></span></div>
+                                <a class="app-btn" href="https://qman-lab.web.app/" target="_blank" rel="noopener"><span class="l-tr">Uygulamayı aç</span><span class="l-en" lang="en">Open the app</span> <i class="fas fa-external-link-alt ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
             <!-- Talks-->
             <section class="resume-section" id="talks">
                 <div class="resume-section-content">
@@ -470,6 +558,29 @@
                     });
                 }
                 apply(document.documentElement.lang === "en" ? "en" : "tr");
+            })();
+        </script>
+        <script>
+            // Uygulama galerisi / App gallery
+            (function () {
+                var galleries = document.querySelectorAll(".app-gallery");
+                for (var g = 0; g < galleries.length; g++) {
+                    (function (gal) {
+                        var main = gal.querySelector(".app-main");
+                        var mainImg = main.querySelector("img");
+                        var btns = gal.querySelectorAll(".app-thumbs button");
+                        for (var i = 0; i < btns.length; i++) {
+                            btns[i].addEventListener("click", function () {
+                                var full = this.getAttribute("data-full");
+                                mainImg.src = full;
+                                mainImg.alt = this.querySelector("img").alt;
+                                main.href = full;
+                                for (var j = 0; j < btns.length; j++) btns[j].classList.remove("active");
+                                this.classList.add("active");
+                            });
+                        }
+                    })(galleries[g]);
+                }
             })();
         </script>
     </body>
