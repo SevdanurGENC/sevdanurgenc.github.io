@@ -40,11 +40,22 @@
             .course-year summary { cursor: pointer; font-weight: 700; color: #CC0000; }
             .course-year p:first-of-type { margin-top: 0.5rem; }
             .meta { color: #6c757d; }
+            .status-press { font-size: 0.8rem; color: #e67700; font-weight: 700; }
             .status-ongoing { font-size: 0.8rem; color: #28a745; font-weight: 700; }
             .lang-switch { position: fixed; top: 1rem; right: 1rem; z-index: 1040; display: flex; border: 2px solid #CC0000; border-radius: 2rem; overflow: hidden; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
             .lang-switch button { border: 0; background: transparent; padding: 0.3rem 0.8rem; font-weight: 800; font-size: 0.85rem; color: #CC0000; cursor: pointer; }
             .lang-switch button[aria-pressed="true"] { background: #CC0000; color: #fff; }
             .subheading a { overflow-wrap: anywhere; }
+            .news-card { display: flex; gap: 1.25rem; align-items: flex-start; border: 1px solid #e9ecef; border-radius: 0.75rem; padding: 1rem; margin-bottom: 1.25rem; }
+            .news-card .news-img { flex: 0 0 240px; display: block; border-radius: 0.5rem; overflow: hidden; }
+            .news-card .news-img img { display: block; width: 100%; height: auto; aspect-ratio: 40 / 21; object-fit: cover; }
+            .news-card .news-src { font-size: 0.8rem; font-weight: 800; color: #6c757d; text-transform: uppercase; letter-spacing: 0.03em; }
+            .news-card h3 { font-size: 1.15rem; text-transform: none; margin: 0.25rem 0 0.5rem; }
+            .news-card blockquote { font-style: italic; color: #495057; border-left: 3px solid #CC0000; padding-left: 0.75rem; margin: 0 0 0.6rem; }
+            .news-card .news-link { font-weight: 800; color: #CC0000; }
+            .news-card .news-url { font-size: 0.8rem; color: #868e96; overflow-wrap: anywhere; }
+            .news-credit { font-size: 0.7rem; color: #868e96; }
+            @media (max-width: 767.98px) { .news-card { flex-direction: column; } .news-card .news-img { flex-basis: auto; width: 100%; } }
             .app-card { border: 1px solid #e9ecef; border-radius: 0.75rem; padding: 1.5rem; margin-bottom: 2.5rem; box-shadow: 0 2px 10px rgba(0,0,0,.04); }
             .app-card h3 { margin-bottom: 0.25rem; }
             .app-card h3 a { color: inherit; }
@@ -87,9 +98,11 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects"><span class="l-tr">Projeler</span><span class="l-en" lang="en">Projects</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#apps"><span class="l-tr">Uygulamalar</span><span class="l-en" lang="en">Apps</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#talks"><span class="l-tr">Söyleşiler</span><span class="l-en" lang="en">Talks</span></a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#news"><span class="l-tr">Basında</span><span class="l-en" lang="en">In the News</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#theses"><span class="l-tr">Tezler</span><span class="l-en" lang="en">Theses</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#courses"><span class="l-tr">Dersler</span><span class="l-en" lang="en">Courses</span></a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#editorship"><span class="l-tr">Editörlük</span><span class="l-en" lang="en">Editorship</span></a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#memberships"><span class="l-tr">Üyelikler</span><span class="l-en" lang="en">Memberships</span></a></li>
                 </ul>
             </div>
         </nav>
@@ -244,6 +257,7 @@
                     <h2 class="mb-5"><span class="l-tr">Yayınlar</span><span class="l-en" lang="en">Publications</span></h2>
                     <div class="subheading mb-3"><span class="l-tr">Uluslararası Hakemli Dergilerde Yayımlanan Makaleler</span><span class="l-en" lang="en">Articles in International Peer-Reviewed Journals</span></div>
                     <ul class="fa-ul mb-5 pub-list">
+                        <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span><strong>Genç S.</strong> (2026). Are Whole-Brain Virtual Twins Personal? Evidence from Open Connectome Data and a Bibliometric Review including Türkiye. <em>Journal of Computational Bioengineering and Clinical Medicine</em>. <span class="status-press"><span class="l-tr">Yayım aşamasında</span><span class="l-en" lang="en">In press</span></span></li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Oğuz D., <strong>Genç S.</strong>, Sönmez Ö. Ş. (2026). <a href="https://doi.org/10.56158/jcosml.2026.1.1.2" target="_blank" rel="noopener">YOLOv8-Based Automatic Lesion Detection in Breast Ultrasound Images: A Reproducible Evaluation on a Small and Imbalanced Dataset <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Journal of Computational Optimization &amp; Scientific Machine Learning</em>, 1(1), 1-15.</li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Hakay C. B., <strong>Genç S.</strong> (2026). <a href="https://doi.org/10.56158/jcosml.2026.1.1.1" target="_blank" rel="noopener">Comparative Analysis of Random Forest and Artificial Neural Network Models for Network Traffic Anomaly Detection on the NSL-KDD Dataset <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Journal of Computational Optimization &amp; Scientific Machine Learning</em>, 1(1), 39-50.</li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Akkuş H. T., Özcan M., <strong>Genç S.</strong> (2025). <a href="https://dergipark.org.tr/tr/pub/piar/article/1817737" target="_blank" rel="noopener">Kuantum Finans Alanında Ortaya Çıkan Eğilimler: Web of Science Verilerini Kullanarak Bibliyometrik Bir Araştırma <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Pamukkale Üniversitesi İşletme Araştırmaları Dergisi</em>, 12(2), 753-765. DOI: 10.47097/piar.1817737</li>
@@ -262,6 +276,8 @@
                     </ul>
                     <div class="subheading mb-3"><span class="l-tr">Ulusal Hakemli Dergilerde Yayımlanan Makaleler</span><span class="l-en" lang="en">Articles in National Peer-Reviewed Journals</span></div>
                     <ul class="fa-ul mb-5 pub-list">
+                        <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Yetim E., Toprak A. F., <strong>Genç S.</strong> (2026). Pancreatic Cancer Diagnosis from Computed Tomography Images Via Multi-Instance Learning and Attention Mechanism-Based Deep Convolutional Neural Networks. <em>Gazi Journal of Engineering Sciences</em> (TR Dizin). <span class="status-press"><span class="l-tr">Yayım aşamasında</span><span class="l-en" lang="en">In press</span></span></li>
+                        <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span><strong>Genç S.</strong> (2026). Flight Delay Prediction and Sector Capacity Optimisation in Turkish Airspace: Tabular, Sequence-Based and Hybrid Machine Learning Models with a Quantum-Inspired QUBO Approach. <em>Gazi Journal of Engineering Sciences</em> (TR Dizin). <span class="status-press"><span class="l-tr">Yayım aşamasında</span><span class="l-en" lang="en">In press</span></span></li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span><strong>Genç S.</strong> (2022). <a href="https://dergipark.org.tr/en/pub/veri/article/1216786" target="_blank" rel="noopener">Common Future of Blockchain and Quantum Computing in Information Technologies: Quantum Blockchain - Bilişim Teknolojilerinde Blok Zincir ve Kuantum Hesaplamanın Ortak Geleceği: Kuantum Blok Zinciri <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Veri Bilimi Dergisi</em>, 5(2), 53-63.</li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Bağcı Daş D., <strong>Genç S.</strong> (2022). <a href="https://dergipark.org.tr/en/pub/veri/article/1185835" target="_blank" rel="noopener">Investigating Word Association Mining Techniques <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Veri Bilimi Dergisi</em>, 5(2), 106-114.</li>
                         <li><span class="fa-li"><i class="fas fa-book" style="color:red"></i></span>Hepkorucu A., <strong>Genç S.</strong> (2019). <a href="https://dergipark.org.tr/en/pub/veri/article/494043" target="_blank" rel="noopener">Kripto Para Değerleri için Spekülatif Fiyat Balonlarının Test Edilmesi: Bitcoin Üzerine Bir Uygulama - Testing Speculative Price Bubbles for Crypto Money Values: An Application for Bitcoin <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>. <em>Veri Bilimi Dergisi</em>, 2(1), 44-50.</li>
@@ -316,6 +332,8 @@
                     </ul>
                     <div class="subheading mb-3"><span class="l-tr">Kitap Bölümleri</span><span class="l-en" lang="en">Book Chapters</span></div>
                     <ul class="fa-ul mb-0 pub-list">
+                        <li><span class="fa-li"><i class="fas fa-bookmark" style="color:red"></i></span><strong>Genç S.</strong> (2026). Physics-Informed Neural Networks: Fundamental Principles and Their Use in Geothermal Gradient Modelling. <em>Computational Intelligence, Optimization and Control Techniques in Engineering Sciences</em>. İdeal Kültür Akademi. ISBN: 978-625-5540-34-8.</li>
+                        <li><span class="fa-li"><i class="fas fa-bookmark" style="color:red"></i></span><strong>Genç S.</strong>, Türkoğlu N. (2026). Sağlıkta Yapay Zeka Entegrasyonu: Klinik Uygulamalar, Veri Egemenliği ve Eğitimde Dönüşüm. Bidge Yayınları. <span class="status-press"><span class="l-tr">Yayım aşamasında</span><span class="l-en" lang="en">In press</span></span></li>
                         <li><span class="fa-li"><i class="fas fa-bookmark" style="color:red"></i></span><strong>Genç S.</strong> (2026). Sağlık Turizminde Kuantum Yapay Zeka ve Hesaplama Yaklaşımları: Teori, Uygulama ve Gelecek Öngörüleri. <em>Sağlık Turizminde Veri Bilimi ve Yapay Zeka</em> (Ed. G. Köse, U. Köse). Detay Yayıncılık. ISBN: 978-625-8822-26-7.</li>
                         <li><span class="fa-li"><i class="fas fa-bookmark" style="color:red"></i></span><strong>Genç S.</strong> (2026). Sağlık Turizminde Veri Bilimi ve Makine Öğrenmesi: Regresyon, Sınıflandırma ve Kümeleme Ekseninde Gelecek Projeksiyonları. <em>Sağlık Turizminde Veri Bilimi ve Yapay Zeka</em> (Ed. G. Köse, U. Köse). Detay Yayıncılık. ISBN: 978-625-8822-26-7.</li>
                         <li><span class="fa-li"><i class="fas fa-bookmark" style="color:red"></i></span><strong>Genç S.</strong> (2026). Machine Learning and Artificial Intelligence Applications in Parkinson's Disease: A Comprehensive Review of the Last Decade. <em>Health &amp; Science 2026-I</em> (Ed. H. Kafadar). Efe Akademi. ISBN: 978-625-392-859-9.</li>
@@ -442,6 +460,105 @@
             </section>
             <hr class="m-0" />
 
+            <!-- News-->
+            <section class="resume-section" id="news">
+                <div class="resume-section-content">
+                    <h2 class="mb-3"><span class="l-tr">Basında</span><span class="l-en" lang="en">In the News</span></h2>
+                    <p class="lead mb-5"><span class="l-tr">Bilim söyleşileri, seminerler ve konferanslarla ilgili haberler ve etkinlik kayıtları.</span><span class="l-en" lang="en">News coverage and event records of my science talks, seminars and conference presentations.</span></p>
+                    <div class="news-card">
+                        <a class="news-img" href="https://mf.balikesir.edu.tr/haberler/muhendisler-icin-kuantum-teknolojilerii-cevrimici-semineri" target="_blank" rel="noopener"><img src="assets/img/news/os-seminer-2026.jpg" alt="" loading="lazy" /><div class="news-credit">Görsel: BAÜN Mühendislik Fakültesi</div></a>
+                        <div>
+                            <div class="news-src">BAÜN Mühendislik Fakültesi · <span class="l-tr">21 Mayıs 2026</span><span class="l-en" lang="en">21 May 2026</span></div>
+                            <h3><a href="https://mf.balikesir.edu.tr/haberler/muhendisler-icin-kuantum-teknolojilerii-cevrimici-semineri" target="_blank" rel="noopener"><span class="l-tr">Mühendisler İçin Kuantum Teknolojileri: Programlamadan Makine Öğrenmesine (çevrim içi seminer)</span><span class="l-en" lang="en">Quantum Technologies for Engineers: From Programming to Machine Learning (online seminar)</span></a></h3>
+                            <blockquote>“…Oş Devlet Üniversitesi (Kırgızistan) … Yazılım Mühendisliği öğrencilerine…”</blockquote>
+                            <a class="news-link" href="https://mf.balikesir.edu.tr/haberler/muhendisler-icin-kuantum-teknolojilerii-cevrimici-semineri" target="_blank" rel="noopener"><span class="l-tr">Habere git</span><span class="l-en" lang="en">Read the news</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">mf.balikesir.edu.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://www.yalovahayat.com/yasam/yalova-guzel-sanatlar-lisesi-nde-bilim-ve-sanat-bulustu-134675" target="_blank" rel="noopener"><img src="assets/img/news/yalova-2026.jpg" alt="" loading="lazy" /><div class="news-credit">Fotoğraf: Yalova Hayat</div></a>
+                        <div>
+                            <div class="news-src">Yalova Hayat · <span class="l-tr">17 Mayıs 2026</span><span class="l-en" lang="en">17 May 2026</span></div>
+                            <h3><a href="https://www.yalovahayat.com/yasam/yalova-guzel-sanatlar-lisesi-nde-bilim-ve-sanat-bulustu-134675" target="_blank" rel="noopener"><span class="l-tr">Yalova Güzel Sanatlar Lisesi'nde Bilim ve Sanat Buluştu</span><span class="l-en" lang="en">Science and Art Meet at Yalova Fine Arts High School</span></a></h3>
+                            <blockquote>“…bilim ile sanatın buluştuğu vizyoner bir bakış açısıyla ilham verici bir söyleşi…”</blockquote>
+                            <a class="news-link" href="https://www.yalovahayat.com/yasam/yalova-guzel-sanatlar-lisesi-nde-bilim-ve-sanat-bulustu-134675" target="_blank" rel="noopener"><span class="l-tr">Habere git</span><span class="l-en" lang="en">Read the news</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">www.yalovahayat.com</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://qturkiye.org/kuantum-makine-ogrenmesi-atolyesi-quantum-dumlupinar/" target="_blank" rel="noopener"><img src="assets/img/news/qturkiye-kml-atolyesi-2026.jpg" alt="" loading="lazy" /><div class="news-credit">Görsel: QTürkiye</div></a>
+                        <div>
+                            <div class="news-src">QTürkiye · Quantum Dumlupınar · <span class="l-tr">7 Mayıs 2026</span><span class="l-en" lang="en">7 May 2026</span></div>
+                            <h3><a href="https://qturkiye.org/kuantum-makine-ogrenmesi-atolyesi-quantum-dumlupinar/" target="_blank" rel="noopener"><span class="l-tr">Kuantum Makine Öğrenmesi Atölyesi</span><span class="l-en" lang="en">Quantum Machine Learning Workshop</span></a></h3>
+                            <blockquote>“…7-8 Mayıs tarihlerinde Kuantum Makine Öğrenmesi Atölyesi gerçekleştirilecektir.”</blockquote>
+                            <a class="news-link" href="https://qturkiye.org/kuantum-makine-ogrenmesi-atolyesi-quantum-dumlupinar/" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">qturkiye.org</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6698" target="_blank" rel="noopener"><img src="assets/img/news/karabuk-2024.jpg" alt="" loading="lazy" /></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">TÜBİTAK Bilim Söyleşileri Portalı</span><span class="l-en" lang="en">TÜBİTAK Science Talks Portal</span> · <span class="l-tr">3 Mayıs 2024</span><span class="l-en" lang="en">3 May 2024</span></div>
+                            <h3><a href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6698" target="_blank" rel="noopener">Kardemir Kız Anadolu İmam Hatip Lisesi · Karabük</a></h3>
+                            <blockquote>“Sunum Başlığı: Kuantum Teknolojisinin Meta Evren Üzerindeki Etkisi”</blockquote>
+                            <a class="news-link" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6698" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">bilimsoylesileri.tubitak.gov.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6655" target="_blank" rel="noopener"><img src="assets/img/news/zonguldak-2024.jpg" alt="" loading="lazy" /></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">TÜBİTAK Bilim Söyleşileri Portalı</span><span class="l-en" lang="en">TÜBİTAK Science Talks Portal</span> · <span class="l-tr">2 Mayıs 2024</span><span class="l-en" lang="en">2 May 2024</span></div>
+                            <h3><a href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6655" target="_blank" rel="noopener">Çaycuma TSO Fen Lisesi · Zonguldak</a></h3>
+                            <blockquote>“Sunum Başlığı: Kuantum Teknolojisinin Meta Evren Üzerindeki Etkisi”</blockquote>
+                            <a class="news-link" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6655" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">bilimsoylesileri.tubitak.gov.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6499" target="_blank" rel="noopener"><img src="assets/img/news/sinop-aihl-2024.jpg" alt="" loading="lazy" /></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">TÜBİTAK Bilim Söyleşileri Portalı</span><span class="l-en" lang="en">TÜBİTAK Science Talks Portal</span> · <span class="l-tr">26 Nisan 2024</span><span class="l-en" lang="en">26 April 2024</span></div>
+                            <h3><a href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6499" target="_blank" rel="noopener">Şehit Ömer Can Açıkgöz Anadolu İmam Hatip Lisesi · Sinop</a></h3>
+                            <blockquote>“Sunum Başlığı: Kuantum Teknolojisinin Meta Evren Üzerindeki Etkisi”</blockquote>
+                            <a class="news-link" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6499" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">bilimsoylesileri.tubitak.gov.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6460" target="_blank" rel="noopener"><img src="assets/img/news/sinop-kutuphane-2024.jpg" alt="" loading="lazy" /></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">TÜBİTAK Bilim Söyleşileri Portalı</span><span class="l-en" lang="en">TÜBİTAK Science Talks Portal</span> · <span class="l-tr">25 Nisan 2024</span><span class="l-en" lang="en">25 April 2024</span></div>
+                            <h3><a href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6460" target="_blank" rel="noopener">Dr. Rıza Nur İl Halk Kütüphanesi · Sinop</a></h3>
+                            <blockquote>“Sunum Başlığı: Kuantum Teknolojisinin Meta Evren Üzerindeki Etkisi”</blockquote>
+                            <a class="news-link" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6460" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">bilimsoylesileri.tubitak.gov.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6428" target="_blank" rel="noopener"><img src="assets/img/news/sinop-ortaokul-2024.jpg" alt="" loading="lazy" /></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">TÜBİTAK Bilim Söyleşileri Portalı</span><span class="l-en" lang="en">TÜBİTAK Science Talks Portal</span> · <span class="l-tr">25 Nisan 2024</span><span class="l-en" lang="en">25 April 2024</span></div>
+                            <h3><a href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6428" target="_blank" rel="noopener">Yunus Emre Ortaokulu · Sinop</a></h3>
+                            <blockquote>“Sunum Başlığı: Kuantum Teknolojisinin Meta Evren Üzerindeki Etkisi”</blockquote>
+                            <a class="news-link" href="https://bilimsoylesileri.tubitak.gov.tr/tr/node/6428" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">bilimsoylesileri.tubitak.gov.tr</div>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <a class="news-img" href="https://qturkiye.org/kuantum-gunleri-23/" target="_blank" rel="noopener"><img src="assets/img/news/qturkiye-kuantum-gunleri-2023.jpg" alt="" loading="lazy" /><div class="news-credit">Görsel: QTürkiye</div></a>
+                        <div>
+                            <div class="news-src"><span class="l-tr">QTürkiye Kuantum Günleri</span><span class="l-en" lang="en">QTurkey Quantum Days</span> · <span class="l-tr">7-8 Ekim 2023</span><span class="l-en" lang="en">7-8 October 2023</span></div>
+                            <h3><a href="https://qturkiye.org/kuantum-gunleri-23/" target="_blank" rel="noopener"><span class="l-tr">Kuantum Günleri '23 · Dijital Dönüşümün Sınırlarını Zorlamak: Kuantum Blok Zinciri</span><span class="l-en" lang="en">Quantum Days '23 · Pushing the Limits of Digital Transformation: Quantum Blockchain</span></a></h3>
+                            <blockquote>“Dijital Dönüşümün Sınırlarını Zorlamak: Kuantum Blok Zinciri”</blockquote>
+                            <a class="news-link" href="https://qturkiye.org/kuantum-gunleri-23/" target="_blank" rel="noopener"><span class="l-tr">Etkinlik sayfasına git</span><span class="l-en" lang="en">View the event page</span> <i class="fas fa-arrow-right fa-xs"></i></a>
+                            <div class="news-url">qturkiye.org</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
             <!-- Theses-->
             <section class="resume-section" id="theses">
                 <div class="resume-section-content">
@@ -521,6 +638,21 @@
                             <strong>Romaya Journal</strong> (Scopus) · <span class="l-tr">Editör</span><span class="l-en" lang="en">Editor</span> · DergiPark <span class="meta">(15.01.2026 - )</span></li>
                         <li><span class="fa-li"><i class="fas fa-pen-nib text-warning"></i></span>
                             <strong><span class="l-tr">KTEAD - Kuantum Teknolojileri ve Enformatik Araştırmaları Dergisi</span><span class="l-en" lang="en">KTEAD - Journal of Quantum Technologies and Informatics Research</span></strong> · <span class="l-tr">Editör</span><span class="l-en" lang="en">Editor</span> · Holistence Academy <span class="meta">(28.11.2024 - )</span></li>
+                    </ul>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- Memberships-->
+            <section class="resume-section" id="memberships">
+                <div class="resume-section-content">
+                    <h2 class="mb-5"><span class="l-tr">Üyelikler</span><span class="l-en" lang="en">Memberships</span></h2>
+                    <div class="subheading mb-3"><span class="l-tr">Avrupa Bilim ve Teknoloji İşbirliği (COST) Aksiyonları</span><span class="l-en" lang="en">European Cooperation in Science and Technology (COST) Actions</span></div>
+                    <ul class="fa-ul mb-0 pub-list">
+                        <li><span class="fa-li"><i class="fas fa-users" style="color:#CC0000"></i></span><strong>COST Action CA24146</strong> · <a href="https://www.cost.eu/actions/CA24146/" target="_blank" rel="noopener">Machine Learning and Quantum Computing for Future Colliders (MLQC4FC) <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a><br /><span class="l-tr">Üye</span><span class="l-en" lang="en">Member</span> · <span class="meta">2025 -</span> <span class="status-ongoing"><span class="l-tr">Devam ediyor</span><span class="l-en" lang="en">Ongoing</span></span></li>
+                        <li><span class="fa-li"><i class="fas fa-users" style="color:#CC0000"></i></span><strong>COST Action CA24147</strong> · <a href="https://www.cost.eu/actions/CA24147/" target="_blank" rel="noopener">Artificial Intelligence Driven Dental Age Estimation Network (AID-AgE) <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a><br /><span class="l-tr">Üye</span><span class="l-en" lang="en">Member</span> · <span class="meta">2025 -</span> <span class="status-ongoing"><span class="l-tr">Devam ediyor</span><span class="l-en" lang="en">Ongoing</span></span></li>
+                        <li><span class="fa-li"><i class="fas fa-users" style="color:#CC0000"></i></span><strong>COST Action CA24148</strong> · <a href="https://www.cost.eu/actions/CA24148/" target="_blank" rel="noopener">EEG101: Fundamentals of Open &amp; Rigorous EEG Science (EEG101) <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a><br /><span class="l-tr">Üye</span><span class="l-en" lang="en">Member</span> · <span class="meta">2025 -</span> <span class="status-ongoing"><span class="l-tr">Devam ediyor</span><span class="l-en" lang="en">Ongoing</span></span></li>
+                        <li><span class="fa-li"><i class="fas fa-users" style="color:#CC0000"></i></span><strong>COST Action CA23151</strong> · <a href="https://www.cost.eu/actions/CA23151/" target="_blank" rel="noopener">Mediterranean Cancer Screening and Early Diagnosis Network (Medi-CaSE) <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a><br /><span class="l-tr">Üye</span><span class="l-en" lang="en">Member</span> · <span class="meta">2024 -</span> <span class="status-ongoing"><span class="l-tr">Devam ediyor</span><span class="l-en" lang="en">Ongoing</span></span></li>
                     </ul>
                 </div>
             </section>
